@@ -43,3 +43,7 @@ Em prática:
 3. Cada afirmação de fato tem Id e data conferidos? Cada citação está no Livro de Autoridades como N3?
 4. Todos os argumentos foram enfrentados (art. 489, § 1º, IV)?
 5. Esta revisão de estilo alterou número, data, Id, citação ou trecho entre aspas? Se sim, desfaça.
+
+## 5. Minuta anterior usada como modelo
+
+Minutas antigas não são corrigidas em bloco, mas, ao usar uma delas (ou qualquer modelo salvo) como base, aplique antes as seções 1 e 2: troque a voz de assessor pela do magistrado e retire o vocabulário de leitura e de IA. Só a redação muda. Fatos, Ids, datas, valores e citações do modelo não se herdam: cada um é reconferido no caso novo.
