@@ -245,6 +245,8 @@ Sinalize expressamente as questões complexas ou controvertidas.
 
 **Fundamentação.** Antes de redigir qualquer fundamento de direito, aplique o PFN: liste as questões jurídicas, verifique os dispositivos e precedentes candidatos, monte o Livro de Autoridades e só então escreva, usando apenas o que estiver no Livro como N3. Revisão de estilo, se houver, vem antes da Fase 4 (regra 23).
 
+**Regras de redação.** Aplique sempre `references/regras-redacao-minuta.md` (voz do magistrado, linguagem simples, estrutura e fundamentação) antes de entregar qualquer minuta.
+
 **Voz da minuta.** Antes de entregar, releia a peça como se fosse o magistrado a assinar: qualquer trecho que soe como assessor falando ao juiz ("recomenda-se", "sugere-se que o juízo", "conforme análise") sai da peça e, se importar, vai para a Nota ao Gabinete.
 
 **Nada do processo de leitura na peça.** A minuta afirma o que *consta dos autos*; ela não conta como foi lida. Saem da peça, e valem para qualquer variação: "documentos lidos", "páginas lidas", "peças lidas", "li", "analisei", "examinei os documentos disponíveis", "conforme a leitura", "até onde foi possível verificar", "no trecho a que tive acesso", "não localizei". Esse vocabulário denuncia elaboração por IA e ainda descreve a limitação do conector, que não é fato do processo. Troque pela forma do juiz, com o Id do documento quando houver:
