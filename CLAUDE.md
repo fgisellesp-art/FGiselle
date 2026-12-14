@@ -10,3 +10,6 @@ Resumo inegociável:
 - Observações, alternativas e pendências ficam na Nota ao Gabinete, fora da peça.
 - Linguagem direta e concisa (Pacto Nacional do Judiciário pela Linguagem Simples, CNJ), sem perder a técnica; fundamentação conforme art. 489, § 1º, do CPC.
 - Estilo nunca altera fato, data, Id ou citação. Nenhuma lei, súmula ou precedente fora do Livro de Autoridades verificado.
+
+## Minutas anteriores usadas como modelo
+Minutas antigas não serão corrigidas em bloco. Mas, sempre que uma delas (ou qualquer modelo salvo) for usada como base de uma nova peça, corrija a redação antes de reaproveitá-la: voz do magistrado, sem vocabulário de leitura ou de IA ("documentos lidos", "páginas lidas", "não localizei", "recomendo"), sem tom de assessor. Mude só a redação; não herde fatos, Ids, datas, valores nem citações do modelo, que precisam ser reconferidos no caso novo.
