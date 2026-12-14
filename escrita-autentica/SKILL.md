@@ -102,3 +102,8 @@ Os considerandos são argumento, não inventário processual. O dispositivo é c
 Para a Etapa 3, leia: `references/padroes-ia.md`
 
 Contém o checklist completo de padrões a remover. Use como filtro final, nunca como ponto de partida.
+
+---
+
+## Minutas judiciais
+A minuta é redigida na voz do magistrado que assina. Siga `assessor/references/regras-redacao-minuta.md`: sem vocabulário de leitura ou de IA, sem tom de assessor, linguagem direta, fundamentação conforme art. 489, § 1º, do CPC.

@@ -59,6 +59,8 @@ Remover ou substituir por argumento concreto:
 - [ ] Considerandos repetem o que o dispositivo já ordena? Cortar redundância
 - [ ] Dispositivo tem aderência real aos fatos do processo ou é fórmula genérica?
 - [ ] Terminologia processual consistente com a fase do processo?
+- [ ] Peça fala do próprio processo de leitura ("documentos lidos", "páginas lidas", "li", "analisei", "não localizei", "até onde foi possível verificar")? Reescrever como o juiz: "Não há nos autos...", "Consta do Id X que...". Se a negativa depende de leitura incompleta, tirar da peça e levar à Nota ao Gabinete
+- [ ] Peça soa como assessor falando ao juiz ("recomenda-se", "sugere-se")? Reescrever na voz do magistrado que assina
 
 ---
 
